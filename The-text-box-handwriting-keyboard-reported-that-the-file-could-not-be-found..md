@@ -1,0 +1,1 @@
+Copy the “HandInput” folder under the source code to the running directory.
